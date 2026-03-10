@@ -1,0 +1,42 @@
+# Build Folders
+bin/
+obj/
+publish/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio / Rider / VS Code
+.vscode/
+.idea/
+*.vs/
+
+# DotNet Core / .NET
+project.lock.json
+project.fragment.lock.json
+*.nupkg
+*.snupkg
+*.pdb
+*.dll
+*.exe
+*.cache
+*.log
+*.db
+
+# Azure / Web Publish
+*.azurePubxml
+*.publishsettings
+*.publish.xml
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*.DS_Store
+
+# Node / Frontend (if any)
+node_modules/
+dist/
